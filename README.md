@@ -16,7 +16,7 @@ Topics covered:
 - Cybersecurity Threats – Phishing, Malware, DDoS, SQL Injection, Brute Force and Ransomware
 - Attack Vectors – Social Engineering, Wireless Attacks and Insider Threats
 
-📄 **Submission:** Task-01-Cybersecurity-Basics.pdf
+📄 📄 **[View / Download Task 01 – Cybersecurity Basics (PDF)](https://github.com/gaurav920-hy/apexplanet-cybersecurity-internship/blob/main/Task-01-Cybersecurity-Basics.pdf)**
 
 ## Tools & Technologies
 - Kali Linux
