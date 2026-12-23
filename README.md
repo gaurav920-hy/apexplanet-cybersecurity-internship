@@ -75,3 +75,22 @@ Topics Covered:
 - Hands-on: Encrypting and Decrypting Messages Using OpenSSL
 
 [View Part 5 – Cryptography Basics (PDF)](Task-01-Part-05-Cryptography-Basics.pdf)
+
+
+### Task 01 – Part 6: Cybersecurity Tools Familiarization
+
+**Status:** Completed
+
+**Tools Covered:**
+- Wireshark – Network traffic capture and packet analysis.
+- Nmap – Network scanning and port identification.
+- Burp Suite – Web traffic interception and analysis.
+- Netcat – TCP connection testing and network debugging.
+
+**Practical Work:**
+- Captured and analyzed network packets using Wireshark.
+- Performed a localhost scan using Nmap.
+- Configured Burp Suite Proxy and inspected HTTP requests.
+- Established a local client-server connection using Netcat.
+
+📄 **Submission:** Task-01-Part-06-Cybersecurity-Tools-Familiarization.pdf
