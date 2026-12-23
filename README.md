@@ -110,6 +110,14 @@ Topics Covered:
 - Verified Kali Linux system information.
 - Accessed the Metasploitable 2 web interface in the lab environment.
 - Captured and inspected network packets using Wireshark.
-
 ### Submission
 📄 [View Lab Setup Report (PDF)](Task-01-Lab-Setup-Report.pdf)
+
+
+
+### Lab Setup Walkthrough
+
+🎥 [Watch Video](Task-01-Lab-Setup-Walkthrough.mp4)
+
+
+
