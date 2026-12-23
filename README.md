@@ -120,4 +120,11 @@ Topics Covered:
 🎥 [Watch Video](Task-01-Lab-Setup-Walkthrough.mp4)
 
 
+## Linux Cheat Sheet
+
+A quick reference guide covering basic Linux commands, file management, permissions, networking, system administration, and cybersecurity tools.
+
+📄 [View Linux Commands Cheat Sheet](Linux-Cheat-Sheet.md)
+
+
 
