@@ -63,3 +63,15 @@ Topics covered:
 - IP Addressing, Subnetting and NAT
 
 📄 **[View / Download Part 4 – Networking Fundamentals (PDF)](https://github.com/gaurav920-hy/apexplanet-cybersecurity-internship/blob/main/Task-01-Part-04-Networking-Fundamentals.pdf)**
+
+
+
+## Task 01 – Part 5: Cryptography Basics
+
+Topics Covered:
+- Symmetric vs Asymmetric Encryption
+- Hashing (MD5 and SHA-256)
+- Digital Certificates and SSL/TLS
+- Hands-on: Encrypting and Decrypting Messages Using OpenSSL
+
+[View Part 5 – Cryptography Basics (PDF)](Task-01-Part-05-Cryptography-Basics.pdf)
