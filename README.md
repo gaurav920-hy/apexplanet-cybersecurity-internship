@@ -49,3 +49,17 @@ Topics covered:
 - Networking Commands (ifconfig, ping, netstat, traceroute)
 
 📄 **[View / Download Part 3 – Linux Fundamentals (PDF)](https://github.com/gaurav920-hy/apexplanet-cybersecurity-internship/blob/main/Task-01-Part-03-Linux-Fundamentals.pdf)**
+
+
+
+### Task 01 – Part 4: Networking Fundamentals
+
+**Status:** Completed
+
+Topics covered:
+- OSI Model Layers & Functions
+- TCP/IP Protocol Suite
+- DNS & HTTP/HTTPS
+- IP Addressing, Subnetting and NAT
+
+📄 **[View / Download Part 4 – Networking Fundamentals (PDF)](https://github.com/gaurav920-hy/apexplanet-cybersecurity-internship/blob/main/Task-01-Part-04-Networking-Fundamentals.pdf)**
