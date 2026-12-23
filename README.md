@@ -35,3 +35,17 @@ Topics covered:
 ---
 
 *Documenting my learning journey in cybersecurity.*
+
+
+
+### Task 01 – Part 3: Linux Fundamentals
+
+**Status:** Completed
+
+Topics covered:
+- File System Navigation (cd, ls, pwd)
+- File & Directory Permissions (chmod, chown)
+- Package Management (apt, dpkg)
+- Networking Commands (ifconfig, ping, netstat, traceroute)
+
+📄 **[View / Download Part 3 – Linux Fundamentals (PDF)](https://github.com/gaurav920-hy/apexplanet-cybersecurity-internship/blob/main/Task-01-Part-03-Linux-Fundamentals.pdf)**
