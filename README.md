@@ -93,4 +93,4 @@ Topics Covered:
 - Configured Burp Suite Proxy and inspected HTTP requests.
 - Established a local client-server connection using Netcat.
 
-📄 **Submission:** Task-01-Part-06-Cybersecurity-Tools-Familiarization.pdf
+📄 **Submission:** Task-01-Part-06-Cybersecurity-Tools-Familiarization.pdf https://github.com/gaurav920-hy/apexplanet-cybersecurity-internship/blob/main/Task-01-Part-06-Cybersecurity-Tools-Familiarization.pdf
