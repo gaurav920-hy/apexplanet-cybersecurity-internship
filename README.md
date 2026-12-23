@@ -94,3 +94,22 @@ Topics Covered:
 - Established a local client-server connection using Netcat.
 
 📄 **Submission:** Task-01-Part-06-Cybersecurity-Tools-Familiarization.pdf https://github.com/gaurav920-hy/apexplanet-cybersecurity-internship/blob/main/Task-01-Part-06-Cybersecurity-Tools-Familiarization.pdf
+
+
+
+## Lab Setup Report
+
+**Status:** Completed
+
+### Lab Environment
+- Kali Linux – Primary penetration testing environment
+- Metasploitable 2 – Intentionally vulnerable virtual machine
+- Wireshark – Network traffic capture and analysis
+
+### Practical Work
+- Verified Kali Linux system information.
+- Accessed the Metasploitable 2 web interface in the lab environment.
+- Captured and inspected network packets using Wireshark.
+
+### Submission
+📄 [View Lab Setup Report (PDF)](Task-01-Lab-Setup-Report.pdf)
